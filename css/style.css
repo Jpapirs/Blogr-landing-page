@@ -18,4 +18,8 @@
   /* Gradientes */
   --gradient-intro: linear-gradient(to right, var(--orange-300), var(--red-550));
   --gradient-body: linear-gradient(to right, var(--purple-950), var(--purple-900));
+
+  /*Fontes*/
+  --font-overpass: 'Overpass', sans-serif;
+  --font-ubuntu: 'Ubuntu', sans-serif;
 }
