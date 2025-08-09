@@ -1,0 +1,21 @@
+:root {
+  /* Primaria Cores */
+  --red-500: hsl(356, 100%, 66%);
+  --red-400: hsl(355, 100%, 74%);
+  --blue-900: hsl(208, 49%, 24%);
+
+  /* Neutra Cores */
+  --white: hsl(0, 100%, 100%);
+  --gray-600: hsl(207, 13%, 34%);
+  --gray-900: hsl(240, 10%, 16%);
+
+  /* Gradientes Cores */
+  --orange-300: hsl(13, 100%, 72%);
+  --red-550: hsl(353, 100%, 62%);
+  --purple-950: hsl(237, 17%, 21%);
+  --purple-900: hsl(237, 23%, 31%);
+
+  /* Gradientes */
+  --gradient-intro: linear-gradient(to right, var(--orange-300), var(--red-550));
+  --gradient-body: linear-gradient(to right, var(--purple-950), var(--purple-900));
+}
